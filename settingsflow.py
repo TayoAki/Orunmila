@@ -1,0 +1,32 @@
+exec(open('dmflow.py').read().split("nav('Project Settings')")[0])
+def settings():
+ nav('Project Settings')
+ p.locator('main').get_by_role('button',name='Opportunities').click()
+settings()
+sub=p.get_by_label('Search subreddits to monitor',exact=True)
+query=p.get_by_label('Add a search query',exact=True)
+blocked=p.get_by_label('Search subreddits to exclude',exact=True)
+assert sub.is_disabled() and query.is_disabled()
+click('Show 10 more');assert p.locator('.queryRows>div').count()==15
+click('Show less');assert p.locator('.queryRows>div').count()==5
+p.locator('.queryRows button').first.click()
+query.fill('booking software for consultants');query.press('Enter')
+p.get_by_text('Already in this list.').wait_for()
+query.fill('best test calendar reddit');query.press('Enter')
+assert query.is_disabled()
+p.get_by_label('Remove techsales',exact=True).click()
+sub.fill('tech');sub.press('ArrowDown');sub.press('Enter')
+assert sub.is_disabled()
+blocked.fill('r/Blocked');blocked.press('Enter')
+blocked.fill('blocked');blocked.press('Enter');p.get_by_text('Already in this list.').wait_for()
+blocked.press('Escape')
+p.get_by_label('Custom AI Reply Instructions').fill('a'*1510)
+assert len(p.get_by_label('Custom AI Reply Instructions').input_value())==1500
+p.get_by_label('Minimum Fit Score').select_option('85')
+click('Save Project');p.reload();settings()
+state=p.evaluate('JSON.parse(localStorage.baz1).all[0]')
+assert state['minimum']==85 and state['exclude']=='Blocked' and 'best test calendar reddit' in state['terms'] and len(state['subs'].split(','))==10
+p.get_by_label('Remove Blocked',exact=True).click()
+assert not p.evaluate('JSON.parse(localStorage.baz1).all[0].exclude')
+print('Community, query and exclusion editing, limits, duplicate handling, keyboard navigation, threshold and reload passed')
+b.close();pw.stop()

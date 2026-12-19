@@ -1,0 +1,41 @@
+exec(open('qa.py').read().split('for k in')[0])
+import json, time
+p.set_default_timeout(18000)
+def nav(t):p.locator('aside').get_by_role('button',name=t,exact=True).click()
+def waitdraft():p.get_by_text('Drafting…',exact=True).wait_for(state='hidden',timeout=95000)
+p.goto(base+'/dashboard')
+field('Product URL','cal.com');click('Analyze My Product');click('Looks good, continue');click('Continue');click('Skip')
+nav('Project Settings')
+p.locator('main').get_by_role('button',name='Opportunities').click()
+click('Edit lists in bulk');p.get_by_role('textbox',name='Subreddits',exact=True).fill('SaaS')
+p.get_by_role('textbox',name='Search keywords').fill('checkout, Stripe, scheduling, calendar, software, founder')
+nav('Autopilot');click('Activity Log');shot('activitycheck');click('Settings');click('Disabled');click('Monitor settings');click('Start monitoring')
+try:
+ p.get_by_text('Stop monitoring',exact=True).wait_for()
+ p.wait_for_function("JSON.parse(localStorage.baz1).all[0].posts.length>0")
+ print('public feed',p.evaluate("JSON.parse(localStorage.baz1).all[0].posts.length"))
+ p.wait_for_function("JSON.parse(localStorage.baz1).all[0].tasks.some(x=>x.ai)",timeout=100000)
+ shot('monitoring');click('Activity Log');shot('aiactivity')
+ p.reload();p.get_by_text('Stop monitoring',exact=True).wait_for();click('Stop monitoring');p.get_by_text('Monitor settings').wait_for()
+ click('Enabled')
+ nav('Queue');p.locator('textarea').first.wait_for();assert len(p.locator('textarea').first.input_value())>40
+ print('AI autopilot draft in queue after reload')
+ nav('Opportunities')
+ p.locator('#importThreads').set_input_files('snapshot.json')
+ p.get_by_role('button',name='Top-Ranked',exact=True).click()
+ click('Comment');p.get_by_label('AI reply instructions').click();p.locator('[role=dialog] textarea').fill('Reply with one practical question about scheduling. Keep it short.');shot('aiprefs');click('Save')
+ click('Draft reply');waitdraft()
+ reply=p.get_by_role('textbox',name='Your comment')
+ assert len(reply.input_value())>25, p.locator('main').inner_text()[:400]
+ print('local AI',len(reply.input_value()),'characters')
+ shot('composercheck')
+ click('Draft reply');waitdraft();click('Undo draft');assert len(reply.input_value())>25
+ click('Add to queue');p.locator('textarea').first.wait_for()
+ nav('Leads');field('Reddit username','test-user');field('Notes','Needs to avoid double booking for interviews across time zones');click('Add lead');click('Write DM');click('Draft DM');waitdraft()
+ assert p.get_by_text('Undo draft',exact=True).count()
+ click('Queue DM');click('DMs');assert p.locator('textarea').count()==1
+ print('revision, undo, manual queue and AI DM passed')
+finally:
+ k=p.evaluate("JSON.parse(localStorage.baz1).all[0].monitorKey")
+ if k:p.evaluate("key=>fetch('/api/monitor',{method:'POST',headers:{'x-local':'1','Content-Type':'application/json'},body:JSON.stringify({action:'stop',key})})",k)
+ b.close()

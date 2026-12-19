@@ -1,0 +1,287 @@
+{
+  "me": {
+    "id": "string",
+    "email": "string",
+    "name": "string",
+    "apiKey": {
+      "id": "string",
+      "name": "string",
+      "scopes": [
+        "string"
+      ]
+    },
+    "plan": {
+      "status": "string",
+      "periodEndsAt": "string",
+      "cancelsAtPeriodEnd": "boolean",
+      "canOrder": "boolean",
+      "billingUrl": "string"
+    }
+  },
+  "projects": {
+    "data": [
+      {
+        "id": "string",
+        "product_name": "string",
+        "product_url": "string",
+        "status": "string",
+        "credits_monthly": "number",
+        "credits_topped_up": "number",
+        "cancel_at_period_end": "boolean",
+        "created_at": "string",
+        "updated_at": "string"
+      }
+    ]
+  },
+  "balance": {
+    "projectId": "string",
+    "balance": {
+      "monthly": "number",
+      "topped_up": "number",
+      "total": "number"
+    }
+  },
+  "product": {
+    "id": "string",
+    "user_id": "string",
+    "product_name": "string",
+    "product_url": "string",
+    "product_description": "string",
+    "icp": "string",
+    "keywords": [
+      "string"
+    ],
+    "competitors": [
+      "string"
+    ],
+    "pain_points": [
+      "string"
+    ],
+    "key_benefits": [
+      "string"
+    ],
+    "key_features": [
+      "string"
+    ],
+    "product_brief": {
+      "summary": "string",
+      "audiences": [
+        "string"
+      ],
+      "use_cases": [
+        "string"
+      ],
+      "not_for": [
+        "string"
+      ],
+      "alternatives": [
+        "string"
+      ],
+      "pricing": "string"
+    },
+    "product_brief_source": "string",
+    "watched_subreddits": [
+      "string"
+    ],
+    "excluded_subreddits": [],
+    "serp_queries": [
+      "string"
+    ],
+    "dm_template": "string",
+    "discover_score_threshold": "number",
+    "discover_classifications": "null",
+    "scoring_custom_instructions": "null",
+    "reply_custom_instructions": "null",
+    "status": "string",
+    "credits_monthly": "number",
+    "credits_topped_up": "number",
+    "cancel_at_period_end": "boolean",
+    "created_at": "string",
+    "updated_at": "string"
+  },
+  "autopilot": {
+    "projectStatus": "string",
+    "enabled": "boolean",
+    "paused": "boolean",
+    "pauseReason": "null",
+    "pace": "string",
+    "relevanceThreshold": "number",
+    "target": "string",
+    "upvotes": {
+      "enabled": "boolean",
+      "mode": "string",
+      "quantity": "number"
+    },
+    "autoTopUpEnabled": "boolean",
+    "credits": "number",
+    "lastPostedAt": "null",
+    "lastCheckedAt": "null",
+    "threads": {
+      "matchingSettings": "number",
+      "canReplyTo": "number",
+      "notRepliedTo": [
+        {
+          "reason": "string",
+          "count": "number",
+          "subreddits": [
+            {
+              "subreddit": "string",
+              "count": "number"
+            }
+          ]
+        }
+      ],
+      "mayBeMore": "boolean"
+    },
+    "lastDays": {
+      "days": "number",
+      "commentsOrdered": "number",
+      "postsSkipped": "number",
+      "skipReasons": [],
+      "recent": []
+    },
+    "note": "string"
+  },
+  "opportunities": {
+    "data": [
+      {
+        "id": "string",
+        "type": "string",
+        "projectId": "string",
+        "productName": "string",
+        "productUrl": "string",
+        "postTitle": "string",
+        "postBody": "string",
+        "postUrl": "string",
+        "subreddit": "string",
+        "postAuthor": "string",
+        "postCreatedUtc": "number",
+        "discoveredAt": "string",
+        "postScore": "number",
+        "postNumComments": "number",
+        "matchPercent": "number",
+        "matchReason": "string",
+        "llmClassification": "string",
+        "proposedReply": "null",
+        "status": "null",
+        "serpPosition": "number",
+        "estimatedTraffic": "number",
+        "serpQuery": "string"
+      }
+    ],
+    "total": "number",
+    "counts": {
+      "recent": "number",
+      "topRanked": "number",
+      "total": "number"
+    },
+    "nextOffset": "null"
+  },
+  "opportunity": {
+    "id": "string",
+    "type": "string",
+    "projectId": "string",
+    "productName": "string",
+    "productUrl": "string",
+    "postTitle": "string",
+    "postBody": "string",
+    "postUrl": "string",
+    "subreddit": "string",
+    "postAuthor": "string",
+    "postCreatedUtc": "number",
+    "discoveredAt": "string",
+    "postScore": "number",
+    "postNumComments": "number",
+    "matchPercent": "number",
+    "matchReason": "string",
+    "llmClassification": "string",
+    "proposedReply": "null",
+    "status": "null",
+    "serpPosition": "number",
+    "estimatedTraffic": "number",
+    "serpQuery": "string",
+    "llmSuggestedAngle": "string"
+  },
+  "recent": {
+    "data": [
+      {
+        "id": "string",
+        "type": "string",
+        "projectId": "string",
+        "productName": "string",
+        "productUrl": "string",
+        "postTitle": "string",
+        "postBody": "string",
+        "postUrl": "string",
+        "subreddit": "string",
+        "postAuthor": "string",
+        "postCreatedUtc": "number",
+        "discoveredAt": "string",
+        "postScore": "number",
+        "postNumComments": "number",
+        "matchPercent": "number",
+        "matchReason": "string",
+        "llmClassification": "string",
+        "proposedReply": "null",
+        "status": "string"
+      }
+    ],
+    "total": "number",
+    "counts": {
+      "recent": "number",
+      "topRanked": "number",
+      "total": "number"
+    },
+    "nextOffset": "null"
+  },
+  "leads": {
+    "data": [
+      {
+        "id": "string",
+        "reddit_username": "string",
+        "status": "string",
+        "proposed_dm": "null",
+        "dm_outreach_status": "null",
+        "best_fit_score": "number",
+        "created_at": "string",
+        "updated_at": "string",
+        "project_id": "string",
+        "lead_reasons": [
+          {
+            "id": "string",
+            "fit_score": "number",
+            "fit_reason": "string",
+            "reason_type": "string",
+            "social_posts": {
+              "body": "string",
+              "title": "string",
+              "subreddit": "string",
+              "post_score": "number",
+              "created_utc": "number",
+              "post_author": "string",
+              "platform_post_url": "string",
+              "post_num_comments": "number"
+            }
+          }
+        ],
+        "projects": {
+          "dm_template": "string",
+          "product_url": "string",
+          "product_name": "string"
+        }
+      }
+    ],
+    "total": "number",
+    "nextOffset": "null"
+  },
+  "replies": {
+    "data": [],
+    "total": "number",
+    "nextOffset": "null"
+  },
+  "messages": {
+    "data": [],
+    "total": "number",
+    "nextOffset": "null"
+  }
+}
