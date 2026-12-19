@@ -1,0 +1,87 @@
+﻿property,value,areas,frames
+animation,0.2s,Explore,381
+animation,0.2s ease-out both v4-fade-in,Company,346
+animation,"0.32s cubic-bezier(0.3, 1.6, 0.4, 1) v4rv-tick-pop",Database,348 349 351 352 353 354 355 366 367 368 369 370 414 415 416
+animation,"0.32s cubic-bezier(0.34, 1.4, 0.64, 1) both v4-menu-in",Account | Home,322 331 338 339 403 411
+animation,"0.42s cubic-bezier(0.22, 1.2, 0.36, 1) both v4-drawer-in",Company,341 346
+animation,"0.46s cubic-bezier(0.3, 0.7, 0.3, 1) 0.024s both lbi-hop",Team,438
+animation,"0.46s cubic-bezier(0.3, 0.7, 0.3, 1) 0.048s both lbi-hop",Team,438
+animation,"0.46s cubic-bezier(0.3, 0.7, 0.3, 1) 0.072s both lbi-hop",Team,438
+animation,"0.46s cubic-bezier(0.3, 0.7, 0.3, 1) 0.096s both lbi-hop",Team,438
+animation,"0.46s cubic-bezier(0.3, 0.7, 0.3, 1) 0.12s both lbi-hop",Team,438
+animation,"0.46s cubic-bezier(0.3, 0.7, 0.3, 1) 0.144s both lbi-hop",Team,438
+animation,"0.46s cubic-bezier(0.3, 0.7, 0.3, 1) 0.168s both lbi-hop",Team,438
+animation,"0.46s cubic-bezier(0.3, 0.7, 0.3, 1) 0.192s both lbi-hop",Team,438
+animation,"0.46s cubic-bezier(0.3, 0.7, 0.3, 1) both lbi-hop",Team,438
+animation,0.5s ease-out fade-in,Explore | Saved,372 381 382 384 387 388 389 390 391 412 413 418
+animation,1.4s ease-in-out 0.07s infinite v4rv-shine,Database,348 414
+animation,1.4s ease-in-out 0.14s infinite v4rv-shine,Database,348 414
+animation,1.4s ease-in-out 0.21s infinite v4rv-shine,Database,348 414
+animation,1.4s ease-in-out 0.28s infinite v4rv-shine,Database,348 414
+animation,1.4s ease-in-out 0.35s infinite v4rv-shine,Database,348 414
+animation,1.4s ease-in-out 0.42s infinite v4rv-shine,Database,348 414
+animation,1.4s ease-in-out 0.49s infinite v4rv-shine,Database,348 414
+animation,1.4s ease-in-out 0.56s infinite v4rv-shine,Database,348 414
+animation,1.4s ease-in-out infinite v4rv-shine,Database,348 414
+transition,0.2s,Chat | Database | Explore | Home | Plans | Reports | Saved | Settings,407 408 409 410 411 412 413 414 415 416 417 418 419 420 421 422
+transition,0.3s,Explore | Saved,372 381 382 384 387 388 389 390 391 412 418
+transition,background 0.15s,Account | Chat | Settings,393 394 395 396 403 405 406 407 417 423
+transition,"background 0.15s, color 0.15s",Company | Home,317 319 321 322 330 331 338 339 341 346 408 409 410 411
+transition,"background 0.15s, opacity 0.15s",Company | Home,317 319 321 322 330 331 338 339 341 346 408 409 410 411
+transition,background 0.16s,Company | Explore,341 346 372 381 382 412 413
+transition,"background 0.16s, border-color 0.16s, scale 0.12s",Database,348 349 351 352 353 354 355 366 367 368 369 370 414 415 416
+transition,"background 0.16s, box-shadow 0.16s",Database,348 349 351 352 353 354 355 366 367 368 369 370 414 415 416
+transition,"background 0.16s, color 0.16s",Account | Chat | Database,348 349 351 352 353 354 355 366 367 368 369 370 393 394 395 403 414 415 416 417
+transition,"background 0.16s, color 0.16s, border-color 0.16s, scale 0.12s",Account | Chat | Company | Database | Explore | Home | Plans | Reports | Saved | Settings | Team,300 305 307 309 310 311 317 319 321 322 330 331 338 339 341 346 348 349 351 352 353 354 355 366 367 368 369 370 372 381 382 383 384 387 388 389 390 391 393 394 395 396 398 403 405 406 407 408 409 410 411 412 413 414 415 416 417 418 419 420 421 422 423 424 425 426 427 428 429 430 431 436 437 438 439
+transition,"background 0.16s, color 0.16s, scale 0.12s",Database | Plans,307 309 310 354 355 421
+transition,"background 0.16s, opacity 0.16s, scale 0.12s",Settings,405 406 407 423
+transition,"background 0.16s, scale 0.12s",Database,348 349 351 352 353 354 355 366 367 368 369 370 414 415 416
+transition,"background 0.16s, scale 0.12s, opacity 0.16s",Plans,307 311 421
+transition,"background 0.16s, scale 0.16s cubic-bezier(0.22, 1, 0.36, 1)",Database,348 349 351 352 353 354 355 366 367 368 369 370 414 415 416
+transition,"background 0.16s, translate 0.3s cubic-bezier(0.22, 1, 0.36, 1)",Explore,372 412 413
+transition,"background 0.16s, width 0.3s cubic-bezier(0.22, 1, 0.36, 1)",Database,348 349 351 352 353 354 355 366 367 368 369 370 414 415 416
+transition,"background 0.18s, border-color 0.18s",Database,348 349 351 352 353 354 355 366 367 368 369 370 414 415 416
+transition,"background 0.18s, border-color 0.18s, scale 0.12s",Database,352 353
+transition,"background 0.2s cubic-bezier(0.22, 1, 0.36, 1), color 0.16s",Company | Home,317 319 321 322 330 331 338 339 341 346 408 409 410 411
+transition,background 0.42s,Settings,405 406 407 423
+transition,"background 0.42s, opacity 0.16s",Settings,405 406 407 423
+transition,background 0.4s,Account | Chat | Company | Database | Explore | Home | Plans | Reports | Saved | Settings | Team,300 305 307 309 310 311 317 319 321 322 330 331 338 339 341 346 348 349 351 352 353 354 355 366 367 368 369 370 372 381 382 383 384 387 388 389 390 391 393 394 395 396 398 403 405 406 407 408 409 410 411 412 413 414 415 416 417 418 419 420 421 422 423 424 425 426 427 428 429 430 431 436 437 438 439
+transition,"background-color 0.15s, color 0.15s",Account | Chat,393 394 395 396 398 403 417
+transition,"background-color 0.15s, color 0.15s, border-color 0.15s",Account | Chat,393 394 395 396 398 403 417
+transition,background-color 0.16s,Database,348 349 351 352 353 354 355 366 367 368 369 370 414 415 416
+transition,background-color 0.18s,Company | Home,317 319 322 330 331 338 339 341 346 409 410 411
+transition,background-color 0.3s,Settings,405 406 407 423
+transition,border-color 0.16s,Account | Chat | Settings,393 394 395 396 398 403 405 406 407 417 423
+transition,"border-color 0.16s, background 0.16s, color 0.16s",Explore,372 412 413
+transition,"box-shadow 0.2s, background-color 0.2s, translate 0.3s cubic-bezier(0.22, 1, 0.36, 1)",Explore,372 412 413
+transition,"color 0.15s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), outline-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.15s cubic-bezier(0.4, 0, 0.2, 1), fill 0.15s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-from 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-via 0.15s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-to 0.15s cubic-bezier(0.4, 0, 0.2, 1)",Explore | Plans | Saved,307 311 381 382 384 387 388 389 390 391 418 421
+transition,"color 0.15s, background 0.15s",Company | Home,317 319 322 330 331 338 339 341 346 409 410 411
+transition,color 0.16s,Account | Chat | Database,348 349 351 352 353 354 355 366 367 368 369 370 393 394 395 396 398 403 414 415 416 417
+transition,"color 0.2s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.2s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.2s cubic-bezier(0.4, 0, 0.2, 1), outline-color 0.2s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.2s cubic-bezier(0.4, 0, 0.2, 1), fill 0.2s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.2s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-from 0.2s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-via 0.2s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-to 0.2s cubic-bezier(0.4, 0, 0.2, 1)",Explore,381
+transition,color 0.3s,Saved | Settings,384 387 388 389 390 391 405 406 407 418 423
+transition,"filter 0.15s, opacity 0.15s",Plans,307 309 310 311 421
+transition,"height 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.168s, bottom 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.168s, background-color 0.16s",Reports,428 429 430
+transition,"height 0.6s cubic-bezier(0.22, 1, 0.36, 1) 1.162s, bottom 0.6s cubic-bezier(0.22, 1, 0.36, 1) 1.162s, background-color 0.16s",Reports,426 427 430 431
+transition,"height 0.6s cubic-bezier(0.22, 1, 0.36, 1) 1.176s, bottom 0.6s cubic-bezier(0.22, 1, 0.36, 1) 1.176s, background-color 0.16s",Reports,426 427 430 431
+transition,"height 0.6s cubic-bezier(0.22, 1, 0.36, 1) 1.19s, bottom 0.6s cubic-bezier(0.22, 1, 0.36, 1) 1.19s, background-color 0.16s",Reports,426 427 430 431
+transition,"height 0.6s cubic-bezier(0.22, 1, 0.36, 1) 1.204s, bottom 0.6s cubic-bezier(0.22, 1, 0.36, 1) 1.204s, background-color 0.16s",Reports,426 427 430 431
+transition,"height 0.6s cubic-bezier(0.22, 1, 0.36, 1) 1.218s, bottom 0.6s cubic-bezier(0.22, 1, 0.36, 1) 1.218s, background-color 0.16s",Reports,426 427 430 431
+transition,"height 0.6s cubic-bezier(0.22, 1, 0.36, 1) 1.232s, bottom 0.6s cubic-bezier(0.22, 1, 0.36, 1) 1.232s, background-color 0.16s",Reports,426 427 430 431
+transition,"height 0.6s cubic-bezier(0.22, 1, 0.36, 1) 1.246s, bottom 0.6s cubic-bezier(0.22, 1, 0.36, 1) 1.246s, background-color 0.16s",Reports,426 427 430 431
+transition,"opacity 0.12s, background 0.12s, color 0.12s",Account | Chat,393 394 395 396 398 403 417
+transition,opacity 0.16s,Database | Reports,348 349 351 352 353 354 355 366 367 368 369 370 414 415 416 425 426 427 428 429 431
+transition,"opacity 0.16s cubic-bezier(0.22, 1, 0.36, 1)",Company | Explore | Home,317 319 322 330 331 338 339 341 346 372 409 410 411 412 413
+transition,"opacity 0.16s, transform 0.2s cubic-bezier(0.16, 1, 0.3, 1)",Account | Chat,393 394 395 403 417
+transition,"opacity 0.22s cubic-bezier(0.22, 1, 0.36, 1)",Account | Chat | Company | Database | Explore | Plans | Reports | Settings,300 305 307 309 310 311 341 346 348 349 351 352 353 354 355 366 367 368 369 370 372 381 382 393 394 395 396 398 403 405 406 407 412 413 414 415 416 417 419 420 421 422 423 424 425 426 427 428 429 430 431 439
+transition,opacity 0.2s,Company | Database | Settings,341 346 349 351 352 353 354 355 366 367 405 406 407 415 423
+transition,"opacity 0.2s, scale 0.42s cubic-bezier(0.3, 1.5, 0.4, 1), translate 0.42s cubic-bezier(0.3, 1.5, 0.4, 1)",Database,348 349 351 352 353 354 355 366 367 368 369 370 414 415 416
+transition,"scale 0.12s, opacity 0.16s",Database,354 355
+transition,"scale 0.16s cubic-bezier(0.22, 1, 0.36, 1)",Account | Chat | Company | Database | Explore | Plans | Reports | Settings,300 305 307 309 310 311 341 346 348 349 351 352 353 354 355 366 367 368 369 370 372 381 382 393 394 395 396 398 403 405 406 407 412 413 414 415 416 417 419 420 421 422 423 424 425 426 427 428 429 430 431 439
+transition,"scale 0.22s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.16s, color 0.16s",Database,349 351 352 353 354 355 366 367 415 416
+transition,"scale 0.26s cubic-bezier(0.3, 1.6, 0.4, 1)",Database,348 349 351 352 353 354 355 366 367 368 369 370 414 415 416
+transition,"transform 0.16s cubic-bezier(0.23, 1, 0.32, 1)",Company,341 346
+transition,"transform 0.42s cubic-bezier(0.22, 1, 0.36, 1)",Saved,384 391 418
+transition,"transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), color 0.22s",Settings | Team,405 406 407 423 436 437 438
+transition,"transform 0.42s cubic-bezier(0.28, 1.28, 0.36, 1), width 0.42s cubic-bezier(0.24, 1.34, 0.38, 1)",Explore | Reports | Settings,382 407 423 428 429 430 431
+transition,"transform 0.42s cubic-bezier(0.34, 3.85, 0.64, 1)",Company | Explore | Home,317 319 322 330 331 338 339 341 346 372 409 410 411 412 413
+transition,"width 0.32s cubic-bezier(0.3, 1.2, 0.4, 1), opacity 0.22s",Database | Plans | Reports,300 305 307 309 310 311 349 351 352 353 354 355 366 367 368 369 370 415 416 420 421 422 425 426 427 428 429 430 431

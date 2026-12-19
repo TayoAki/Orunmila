@@ -1,0 +1,564 @@
+.feednav:has(.menu) {
+  backdrop-filter: none;
+}
+.menu .calendar button {
+  font-size: 12px;
+}
+@media (max-width: 1258px) {
+  .highlights {
+    display: none;
+  }
+  .tinysearch {
+    display: inline-grid;
+  }
+  .explore,
+  .saved {
+    margin: 0 40px;
+  }
+}
+@media (max-width: 980px) {
+  .chat {
+    padding-inline: 14px;
+  }
+  .teamForm {
+    flex-wrap: wrap;
+  }
+  .teamForm > input {
+    min-width: 140px;
+  }
+}
+@media (max-width: 900px) {
+  .sidebar {
+    width: 76px;
+    align-items: center;
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .sidebar nav button {
+    width: 48px;
+    padding: 0;
+    justify-content: center;
+  }
+  .sidebar nav span,
+  .sidebar .brand span,
+  .person > div,
+  .person > svg,
+  .usage,
+  .threads {
+    display: none;
+  }
+  .sidebar .brandBtn {
+    padding: 0;
+  }
+  .sidebar .account {
+    padding-inline: 0;
+  }
+  .reportPage {
+    padding: 26px 16px;
+  }
+  .reportPage > .between {
+    flex-wrap: wrap;
+  }
+  .reportPage h1 {
+    font-size: 32px;
+  }
+  .reportRow {
+    flex-wrap: wrap;
+  }
+  .reportRow small.flex {
+    display: none;
+  }
+  .explore,
+  .saved {
+    margin: 0;
+    padding: 48px 40px;
+  }
+  .feed {
+    width: 100%;
+  }
+  .exploreBar {
+    flex-wrap: wrap;
+  }
+  .exploreBar .field {
+    min-width: min(100%, 230px);
+    flex-basis: 210px;
+  }
+  .sub {
+    flex-wrap: wrap;
+  }
+  .dbRail {
+    display: none;
+  }
+  .dbRail.opened {
+    display: flex;
+    position: fixed;
+    inset: 0 auto 0 0;
+    background: var(--bg);
+    width: min(300px, 85vw);
+    z-index: 42;
+  }
+  .screenCover {
+    z-index: 41;
+    width: 100%;
+    height: 100%;
+  }
+  .mobileOnly {
+    display: flex;
+    justify-content: space-between;
+  }
+  .chat > .mobileOnly {
+    position: absolute;
+    top: 14px;
+    left: 96px;
+    right: 18px;
+    z-index: 1;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  .talking {
+    padding-top: 48px;
+  }
+  .chart .between {
+    flex-wrap: wrap;
+  }
+  .dbBar {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .dbBar .field {
+    min-width: 150px;
+  }
+  .dbBar > .seg {
+    max-width: 100%;
+  }
+  .dateRow {
+    grid-template-columns: 1.2fr 1fr;
+  }
+  .dateRow > *:last-child {
+    display: none;
+  }
+  .catalog header {
+    gap: 12px;
+  }
+  .docs {
+    display: block;
+  }
+  .docs aside {
+    flex-direction: row;
+    overflow: auto;
+  }
+  .docs aside button {
+    white-space: nowrap;
+  }
+}
+@media (max-width: 760px) {
+  .veil {
+    padding: 10px;
+  }
+  .sidecard {
+    padding: 0;
+  }
+  .plans {
+    padding: 26px 12px 14px;
+  }
+  .planCards {
+    grid-template-columns: 1fr;
+  }
+  .tier {
+    min-height: 0;
+  }
+  .teamPromo {
+    flex-wrap: wrap;
+  }
+  .plansTitle h2 {
+    font-size: 19px;
+  }
+  .plansTitle {
+    padding-inline: 20px;
+  }
+  .chat {
+    padding-top: 96px;
+  }
+  .chat.talking {
+    padding-top: 52px;
+  }
+  .chat h1 {
+    font-size: 31px;
+  }
+  .grok {
+    margin-bottom: 28px;
+    flex-wrap: wrap;
+  }
+  .intro {
+    margin-bottom: 24px;
+  }
+  .source {
+    display: none;
+  }
+  .postTitle {
+    flex-wrap: wrap;
+  }
+  .postTitle > span:first-child {
+    min-width: 90px;
+  }
+  .post {
+    padding: 14px 14px 9px;
+    gap: 10px;
+  }
+  .promo {
+    padding: 12px;
+    flex-wrap: wrap;
+    font-size: 13px;
+  }
+  .promo .flex {
+    min-width: 135px;
+  }
+  .filters {
+    padding: 0 10px;
+  }
+  .reportPage h1 {
+    font-size: 28px;
+  }
+  .reportRow {
+    padding: 12px 6px;
+    gap: 7px;
+  }
+  .reportRow > b {
+    font-size: 14px;
+  }
+  .reportRow > .muted,
+  .reportRow > .blurred,
+  .reportRow > small:not(.badge) {
+    display: none;
+  }
+  .tabular .gridrow {
+    grid-template-columns: minmax(0, 1fr) 64px 34px;
+    gap: 6px;
+    padding: 8px 4px;
+  }
+  .tabular .gridrow.selecting {
+    padding-left: 34px;
+  }
+  .tabular.selecting .gridrow {
+    padding-left: 34px;
+  }
+  .selecting .tick {
+    left: 4px;
+  }
+  .dbHead {
+    padding: 20px 14px 10px;
+  }
+  .dbHead > .between {
+    flex-wrap: wrap;
+  }
+  .db .new,
+  .daytable .new {
+    display: none;
+  }
+  .daily .sheet {
+    padding: 18px 14px 0;
+    max-height: calc(100dvh - 20px);
+  }
+  .dayFilters {
+    gap: 6px;
+    margin: 10px 0;
+  }
+  .dayFilters select {
+    min-width: 0;
+    max-width: 49%;
+    flex: 1;
+    padding-inline: 5px;
+  }
+  .dayFilters .field {
+    min-width: 120px;
+    max-width: 100%;
+  }
+  .daytable .stack small {
+    display: none;
+  }
+  .daytable .stack {
+    max-width: 60px;
+  }
+  .onboard {
+    padding: 22px 18px;
+  }
+  .onboard section {
+    margin-top: 6vh;
+  }
+  .choices button {
+    font-size: 12px;
+  }
+  .public .receipt:nth-child(n + 3):not(:last-child) {
+    display: none;
+  }
+  .hero header {
+    left: 16px;
+    right: 16px;
+  }
+  .hero header > .row {
+    gap: 9px;
+    font-size: 11px;
+  }
+  .hero p {
+    font-size: 15px;
+  }
+  .hero .primary,
+  .hero .secondary {
+    font-size: 13px;
+    padding: 0 12px;
+  }
+  .public > section:not(.hero) {
+    padding: 46px 14px;
+  }
+  .public .publicRow {
+    grid-template-columns: minmax(0, 1fr) 100px 20px;
+    font-size: 13px;
+  }
+  .publicRow .tag {
+    display: none;
+  }
+}
+@media (max-width: 600px) {
+  .sidebar {
+    width: 76px;
+  }
+  .shell {
+    --compact: 1;
+  }
+  .card {
+    min-height: 200px;
+  }
+  .pad,
+  .reportPage {
+    padding: 28px 14px 55px;
+  }
+  .exploreBar .field {
+    flex-basis: 100%;
+  }
+  .explore .seg button {
+    font-size: 12px;
+    padding: 0 10px;
+  }
+  .explore h1 {
+    font-size: 25px;
+  }
+  .promo .bubble {
+    display: none;
+  }
+  .promo b {
+    font-size: 14px;
+  }
+  .promo .primary {
+    padding: 0 10px;
+    font-size: 12px;
+  }
+  .promo .flex {
+    font-size: 12px;
+  }
+  .post .logo {
+    max-width: 34px;
+    max-height: 34px;
+  }
+  .post .logo svg {
+    max-width: 22px;
+  }
+  .post p {
+    font-size: 14px;
+  }
+  .postTitle small {
+    display: none;
+  }
+  .postTitle .tag {
+    height: 21px;
+    font-size: 11px;
+    padding-inline: 6px;
+  }
+  .filters .icon {
+    width: 30px;
+  }
+  .feednav > .pop {
+    padding: 0 32px;
+  }
+  .post .bottom {
+    gap: 8px;
+  }
+  .bottom .row {
+    gap: 4px;
+  }
+  .site .seg {
+    max-width: 100%;
+  }
+  .reportPage .chip,
+  .reportPage .primary {
+    padding-inline: 10px;
+  }
+  .reportRow .new {
+    display: none;
+  }
+  .repTab {
+    margin-top: 15px;
+  }
+  .reportRow svg:last-child {
+    margin-left: auto;
+  }
+  .chart {
+    padding: 14px;
+  }
+  .chart small {
+    font-size: 10px;
+  }
+  .chart .row {
+    gap: 5px;
+  }
+  .chart .plot {
+    gap: 0.5px;
+  }
+  .daily h1 {
+    font-size: 20px;
+    line-height: 1.2;
+  }
+  .daily .sheet > .row:first-child > div {
+    min-width: 80%;
+  }
+  .daily .sheet > .row:first-child > .icon {
+    position: absolute;
+    right: 10px;
+    top: 12px;
+  }
+  .dbBar {
+    padding: 8px 10px;
+  }
+  .dbHead .secondary {
+    font-size: 12px;
+    height: 32px;
+    padding-inline: 10px;
+  }
+  .dbHead h1 {
+    font-size: 23px;
+  }
+  .dbHead small {
+    font-size: 11px;
+  }
+  .dbTabs button {
+    font-size: 13px;
+  }
+  .dbBar .seg button {
+    font-size: 12px;
+    padding: 0 7px;
+  }
+  .db .col4,
+  .daily .col4 {
+    display: none;
+  }
+  .tabular .gridrow {
+    grid-template-columns: minmax(0, 1fr) 36px;
+  }
+  .dbMain .tokens {
+    max-height: 80px;
+    overflow: auto;
+  }
+  .chat h1 {
+    font-size: 26px;
+  }
+  .grok .secondary {
+    width: 100%;
+  }
+  .grok .flex {
+    min-width: 100px;
+  }
+  .chat .bigseg button {
+    font-size: 12px;
+    padding: 0 10px;
+  }
+  .chat .answers .stack,
+  .answers .row > small,
+  .chat .grok img {
+    display: none;
+  }
+  .chat .answers {
+    padding: 8px;
+  }
+  .chat .row {
+    gap: 6px;
+  }
+  .chat .answers .logo {
+    display: none;
+  }
+  .question {
+    font-size: 14px;
+  }
+  .team .panel {
+    padding: 17px;
+  }
+  .teamForm {
+    align-items: stretch;
+  }
+  .teamForm label,
+  .teamForm input,
+  .teamForm select {
+    width: 100%;
+  }
+  .stepper {
+    justify-content: space-around;
+  }
+  .profile .between,
+  .settingRow,
+  .saved > .row,
+  .plans .row.teamPromo {
+    flex-wrap: wrap;
+  }
+  .settings .profile {
+    padding: 16px;
+  }
+  .saved .folders {
+    gap: 8px;
+  }
+  .folders > button {
+    width: calc(50% - 5px);
+  }
+  .folder {
+    max-width: 80%;
+  }
+  .hist .row {
+    gap: 4px;
+  }
+  .discover > .row {
+    gap: 6px;
+  }
+  .discover {
+    padding: 10px;
+  }
+  .discover .seg button {
+    padding: 0 9px;
+  }
+  .member .sheet {
+    padding: 0;
+  }
+  .onboard .brand span {
+    font-size: 18px;
+  }
+  .onboard .preview .tag {
+    display: none;
+  }
+  .hero .constellation > span:nth-child(even) {
+    display: none;
+  }
+  .hero header .primary {
+    height: 33px;
+  }
+  .public .plans {
+    padding: 0;
+  }
+  .sky .primary {
+    white-space: normal;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

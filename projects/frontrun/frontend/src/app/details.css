@@ -1,0 +1,191 @@
+.promo .flex > div {
+  font-size: 14px;
+  letter-spacing: -0.016em;
+}
+.post p {
+  margin-bottom: 20px;
+}
+.postTitle > span:first-child {
+  min-width: 0;
+}
+.trends {
+  padding: 12px 16px 13px;
+}
+.trend {
+  gap: 12px;
+}
+.trends .blue {
+  margin-top: 4px;
+}
+.exploreBar .seg {
+  flex: none;
+}
+.explore .tune p {
+  max-width: 100%;
+  font-size: 13px;
+}
+.catalogTable,
+.board {
+  border: 1px solid var(--edge);
+  background: var(--panel);
+  border-radius: 18px;
+  overflow: auto;
+}
+.catalogTable > div {
+  min-width: 720px;
+  display: grid;
+  grid-template-columns: 30px minmax(160px, 1.7fr) 1.5fr 1fr 0.8fr 0.75fr 90px;
+  gap: 14px;
+  padding: 14px;
+  border-bottom: 1px solid var(--edge);
+  font-size: 13px;
+}
+.catalogTable .peopleHead {
+  font-size: 12px;
+  background: var(--tint);
+  color: var(--muted);
+}
+.catalogTable > div:hover {
+  background: var(--tint);
+}
+.board .skeleton {
+  display: block;
+}
+.board .gate {
+  border: 1px solid var(--edge);
+}
+.board .primary {
+  background: var(--blue);
+  color: white;
+}
+.feedWrap:has(.menu) .post:has(.menu) {
+  background: transparent;
+}
+.feednav:has(.menu) {
+  z-index: 36;
+}
+.reportRow > .new {
+  color: #67a4ff;
+}
+.talk .intro {
+  letter-spacing: -0.01em;
+}
+.chat > .bigseg button:before {
+  content: "✧";
+  color: var(--text);
+  background: var(--edge);
+  display: inline-grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+}
+.chat > .bigseg button.chosen:before {
+  background: var(--text);
+  color: var(--bg);
+}
+.chat > .bigseg button:first-child:before {
+  content: "≡";
+  font-size: 18px;
+}
+.talking .conversation .brand {
+  display: inline-flex;
+}
+.simple label input:not([type="file"]) {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+}
+.setupPlan .plansTitle p {
+  color: var(--sub);
+}
+.light .sky {
+  --text: white;
+  --bg: #163e7d;
+}
+.public .booking {
+  overflow: auto;
+}
+.public .booking button {
+  flex: none;
+}
+.public > .agentBand {
+  padding-inline: 16px;
+}
+@media (max-width: 900px) {
+  .sidebar {
+    overflow: auto;
+    scrollbar-width: none;
+  }
+  .sidebar .menu {
+    position: fixed;
+  }
+  .exploreBar .seg {
+    max-width: 100%;
+  }
+  .explore {
+    padding-inline: 40px;
+  }
+  .settings {
+    padding-inline: 16px;
+  }
+}
+@media (max-width: 600px) {
+  .chat > .bigseg button:before {
+    display: none;
+  }
+  .chat > .bigseg button {
+    padding: 0 12px;
+  }
+  .promo .flex > div {
+    font-size: 12px;
+  }
+  .post p {
+    margin-bottom: 11px;
+  }
+  .explore {
+    padding-inline: 14px;
+  }
+  .exploreBar .field {
+    max-width: 100%;
+  }
+  .public .booking {
+    gap: 5px;
+  }
+  .public .word {
+    font-size: 19vw;
+  }
+  .feed .tokens {
+    padding-inline: 10px;
+  }
+}
+@media (max-width: 360px) {
+  .sidebar {
+    width: 58px;
+  }
+  .promo .primary {
+    height: 30px;
+  }
+  .profile .seg button {
+    padding: 0 6px;
+    width: 82px;
+  }
+}
+@media (max-height: 640px) {
+  .sidebar {
+    padding-block: 8px;
+    overflow-y: auto;
+  }
+  .sidebar nav button {
+    height: 38px;
+  }
+  .sidebar .account {
+    padding-top: 10px;
+  }
+  .sidebar .brandBtn {
+    margin-bottom: 8px;
+  }
+  .person {
+    min-height: 50px;
+  }
+}

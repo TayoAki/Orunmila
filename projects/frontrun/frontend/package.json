@@ -1,0 +1,39 @@
+{
+  "name": "frontrun-ui",
+  "version": "1.0.0",
+  "description": "Local, interactive Frontrun UI study with mock data",
+  "scripts": {
+    "dev": "node node_modules/next/dist/bin/next dev --webpack --hostname 127.0.0.1 --port 3001",
+    "build": "node node_modules/next/dist/bin/next build --webpack",
+    "start": "npm run dev",
+    "check": "next typegen && tsc --noEmit --noUnusedLocals",
+    "offline": "node offline.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "private": true,
+  "dependencies": {
+    "@fontsource-variable/google-sans": "^5.3.5",
+    "@fontsource-variable/inter": "5.3.2",
+    "@fontsource-variable/inter-tight": "5.3.1",
+    "@fontsource/dm-serif-display": "5.3.1",
+    "@fontsource/figtree": "^5.3.1",
+    "@phosphor-icons/react": "2.1.10",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "lucide-react": "^1.94.0",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "prettier": "^3.10.3"
+  }
+}

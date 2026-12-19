@@ -1,0 +1,154 @@
+﻿family,size,weight,lineHeight,tracking,case,areas,frames
+"""DM Serif Display"", Georgia, serif",11.5px,600,14.95px,-0.115px,uppercase,Settings,405 406 407 423
+"""DM Serif Display"", Georgia, serif",11.5px,500,14.95px,normal,none,Settings,405 406 407 423
+"""DM Serif Display"", Georgia, serif",18px,500,23.4px,-0.18px,none,Explore,372 412 413
+"""DM Serif Display"", Georgia, serif",24px,600,32px,-0.24px,none,Explore | Saved,381 384 391 418
+"""DM Serif Display"", Georgia, serif",26px,500,32px,-0.26px,none,Database,348 349 351 352 353 354 355 366 367 368 369 370 414 415 416
+"""DM Serif Display"", Georgia, serif",26px,600,32px,-0.26px,none,Saved,387 388 389 390
+"""DM Serif Display"", Georgia, serif",26px,700,33.8px,-0.26px,none,Team,436 437 438
+"""DM Serif Display"", Georgia, serif",28px,700,35px,-0.28px,none,Settings,405 406 407 423
+"""DM Serif Display"", Georgia, serif",30px,500,36px,-0.3px,none,Explore,372 382 412 413
+"""Google Sans"", ""Google Sans Text"", Inter, sans-serif",16px,500,22.4px,normal,none,Explore,372 412 413
+"""Google Sans"", ""Google Sans Text"", Inter, sans-serif",18px,500,24px,-0.27px,none,Explore,372 412 413
+"""Google Sans"", Inter, -apple-system, sans-serif",18px,500,25.2px,-0.36px,none,Home,317 319 321 322 338 339 408 409 410 411
+"""Google Sans"", Inter, -apple-system, sans-serif",21px,500,29.4px,-0.42px,none,Account | Chat | Company | Database | Explore | Home | Plans | Reports | Saved | Settings | Team,300 305 307 309 310 311 317 319 321 322 330 331 338 339 341 346 348 349 351 352 353 354 355 366 367 368 369 370 372 381 382 383 384 387 388 389 390 391 393 394 395 396 398 403 405 406 407 408 409 410 411 412 413 414 415 416 417 418 419 420 421 422 423 424 425 426 427 428 429 430 431 436 437 438 439
+"""Google Sans"", Inter, -apple-system, sans-serif",22px,500,24.2px,-0.55px,none,Plans,307 309 310 421
+"""Google Sans"", Inter, -apple-system, sans-serif",34px,500,42.5px,-0.68px,none,Plans | Reports,300 305 307 309 310 311 419 420 421 422 424 425 426 427 428 429 430 431 439
+"""Google Sans"", Inter, -apple-system, sans-serif",36px,500,45px,-0.72px,none,Account | Chat,393 394 395 396 398 403 417
+"""Google Sans"", Inter, sans-serif",11.5px,400,16.1px,-0.155px,none,Company | Home,317 319 321 322 330 331 338 339 341 346 409 410 411
+"""Google Sans"", Inter, sans-serif",15px,500,21px,-0.15px,none,Company,341 346
+"""Google Sans"", Inter, sans-serif",15.5px,500,21.7px,-0.155px,none,Company | Home,317 319 321 322 330 331 338 339 341 346 408 409 410 411
+"""Google Sans"", Inter, sans-serif",16px,500,22.4px,-0.16px,none,Company | Home,317 319 322 330 331 338 339 341 346 409 410 411
+"""Google Sans"", Inter, sans-serif",20px,500,26px,-0.4px,none,Company,341 346
+"-apple-system, BlinkMacSystemFont, ""SF Pro Text"", ""SF Pro Display"", ""Helvetica Neue"", sans-serif",10px,400,14px,normal,none,Saved,384 391 418
+"-apple-system, BlinkMacSystemFont, ""SF Pro Text"", ""SF Pro Display"", ""Helvetica Neue"", sans-serif",11px,400,15.4px,normal,none,Explore | Saved,381 384 391 418
+"-apple-system, BlinkMacSystemFont, ""SF Pro Text"", ""SF Pro Display"", ""Helvetica Neue"", sans-serif",11px,500,15.4px,normal,none,Explore | Saved,381 384 391 418
+"-apple-system, BlinkMacSystemFont, ""SF Pro Text"", ""SF Pro Display"", ""Helvetica Neue"", sans-serif",11px,600,16px,0.11px,none,Saved,384 391 418
+"-apple-system, BlinkMacSystemFont, ""SF Pro Text"", ""SF Pro Display"", ""Helvetica Neue"", sans-serif",11.2px,600,20px,0.56px,uppercase,Explore,381
+"-apple-system, BlinkMacSystemFont, ""SF Pro Text"", ""SF Pro Display"", ""Helvetica Neue"", sans-serif",11.2px,600,20px,0.56px,none,Explore,381
+"-apple-system, BlinkMacSystemFont, ""SF Pro Text"", ""SF Pro Display"", ""Helvetica Neue"", sans-serif",13px,400,20px,normal,none,Explore,381
+"-apple-system, BlinkMacSystemFont, ""SF Pro Text"", ""SF Pro Display"", ""Helvetica Neue"", sans-serif",13.6px,400,20px,normal,none,Explore,381
+"-apple-system, BlinkMacSystemFont, ""SF Pro Text"", ""SF Pro Display"", ""Helvetica Neue"", sans-serif",14px,400,19.6px,0.14px,none,Explore,381
+"-apple-system, BlinkMacSystemFont, ""SF Pro Text"", ""SF Pro Display"", ""Helvetica Neue"", sans-serif",15px,400,21px,normal,none,Explore | Saved,381 384 391 418
+"Figtree, Inter, -apple-system, BlinkMacSystemFont, sans-serif",14px,400,21px,normal,none,Account | Chat | Company | Database | Explore | Home | Plans | Reports | Saved | Settings | Team,300 305 307 309 310 311 317 319 321 322 330 331 338 339 341 346 348 349 351 352 353 354 355 366 367 368 369 370 372 381 382 383 384 387 388 389 390 391 393 394 395 396 398 403 405 406 407 408 409 410 411 412 413 414 415 416 417 418 419 420 421 422 423 424 425 426 427 428 429 430 431 436 437 438 439
+"Figtree, system-ui, sans-serif",10px,500,14px,normal,none,Company,341
+"Figtree, system-ui, sans-serif",13px,600,18.2px,normal,none,Company,341
+"Figtree, system-ui, sans-serif",13px,400,18.2px,normal,none,Company,346
+"Figtree, system-ui, sans-serif",14px,400,19.6px,normal,none,Company,341 346
+"Figtree, system-ui, sans-serif",14px,400,22px,normal,none,Company,341 346
+"Figtree, system-ui, sans-serif",15px,600,21px,normal,none,Company,341 346
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",9px,700,11.25px,normal,none,Plans,307 311 421
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",10.5px,600,14.7px,normal,none,Plans,307 309 310 311 421
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",11px,600,15.4px,normal,none,Plans | Reports,300 305 307 309 310 311 420 421 422
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",11px,400,16px,0.11px,none,Plans,307 311 421
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",11px,500,16px,0.11px,none,Plans,307 311 421
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",11px,600,15.4px,0.66px,uppercase,Reports,425 426 427 428 429 430 431
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",11.5px,600,16.1px,normal,none,Account | Chat | Company | Database | Explore | Home | Plans | Reports | Saved | Settings | Team,300 305 307 317 319 321 322 338 339 341 348 349 351 352 353 354 355 366 367 368 369 370 372 381 382 383 384 387 388 389 393 394 395 396 398 403 405 406 407 408 409 410 411 412 413 414 415 416 417 418 419 420 421 422 423 424 425 426 427 428 429 436 437 439
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",11.5px,600,16.1px,0.805px,uppercase,Plans,307 309 310 311 421
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",11.5px,400,16.1px,normal,none,Plans,307 311 421
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",11.5px,600,16.1px,0.23px,uppercase,Home,322 331 338 339 411
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",12px,600,16.8px,normal,none,Home | Plans | Reports,300 305 307 309 310 311 317 319 321 322 338 409 410 411 419 420 421 422 424 425 426 427 428 429 430 431 439
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",12px,600,12px,normal,none,Plans | Reports,300 305 307 309 310 311 420 421 422
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",12px,400,16.2px,normal,none,Plans,307 309 310 311 421
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",12px,400,15px,normal,none,Plans,307 309 310 311 421
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",12px,400,16.8px,normal,none,Account | Chat | Home | Plans | Reports,307 309 310 311 317 319 321 322 338 339 393 394 395 403 408 409 410 411 417 421 425 426 427 428 429
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",12px,600,15px,normal,none,Plans,307 311 421
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",12px,500,16.8px,normal,none,Account | Chat,393 394 395 396 398 403 417
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",12px,700,16.8px,0.6px,uppercase,Reports,425 426 427 428 429 430 431
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",12.42px,400,19.872px,normal,none,Account | Chat,393 394 395 403 417
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",12.5px,400,17.5px,normal,none,Account | Chat | Company | Database | Explore | Home | Plans | Reports | Saved | Settings | Team,300 305 307 311 317 319 321 322 338 339 341 348 349 351 352 353 354 355 366 367 368 369 370 372 381 382 383 384 387 388 389 393 394 395 396 398 403 405 406 407 408 409 410 411 412 413 414 415 416 417 418 419 420 421 422 423 424 425 426 427 428 429 436 437 438 439
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",12.5px,600,15px,normal,none,Plans,307 309 310 311 421
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",12.5px,500,17.5px,normal,none,Plans,307 311 421
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",12.5px,400,18.125px,0.125px,none,Plans,307 311 421
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",12.5px,400,16px,0.125px,none,Plans,307 311 421
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",12.5px,500,17.5px,0.25px,none,Company | Home,317 319 321 322 330 331 338 339 341 346 408 409 410 411
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",12.5px,400,17.5px,0.25px,none,Company | Home,317 319 321 322 330 331 338 339 341 346 408 409 410 411
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",12.5px,500,17.5px,-0.125px,none,Company,341 346
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",13px,600,18.2px,normal,none,Account | Chat | Plans | Reports | Team,300 305 307 309 310 311 393 394 395 403 417 419 420 421 422 424 436 437 438 439
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",13px,400,18.2px,normal,none,Account | Chat | Company | Home | Plans | Reports,300 305 307 317 319 321 322 330 331 338 339 341 346 393 394 395 396 398 403 408 409 410 411 417 419 420 421 422 424 425 426 427 428 429 430 431 439
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",13px,400,13px,normal,none,Plans | Reports,300 305 307 420 421 422
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",13px,400,20px,normal,none,Plans,307 309 310 421
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",13px,600,16px,0.13px,none,Plans,307 311 421
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",13px,500,18.2px,normal,none,Account | Chat,393 394 395 396 398 403 417
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",13.5px,400,18.9px,normal,none,Account | Chat | Company | Database | Explore | Home | Plans | Reports | Saved | Settings | Team,300 305 307 317 319 321 322 338 339 341 348 349 351 352 353 354 355 366 367 368 369 370 372 381 382 383 384 387 388 389 393 394 395 396 398 403 405 406 407 408 409 410 411 412 413 414 415 416 417 418 419 420 421 422 423 424 425 426 427 428 429 436 437 438 439
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",13.5px,500,18.9px,normal,none,Account | Chat | Company | Home | Plans | Reports,300 305 307 309 310 311 317 319 322 330 331 338 339 341 346 393 394 395 396 398 403 409 410 411 417 419 420 421 422 424 425 426 427 428 429 430 431 439
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",13.5px,400,18.9px,0.25px,none,Home,322 331 411
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",13.5px,400,21.6px,normal,none,Account | Chat,393 394 395 403 417
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",13.5px,700,18.9px,normal,none,Team,436 437 438
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",13.5px,600,18.9px,normal,none,Team,436 437 438
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",13.5px,900,18.9px,normal,none,Team,436 437 438
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",14px,600,19.6px,normal,none,Plans | Reports,300 305 307 309 310 311 419 420 421 422 424 439
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",14px,400,19.6px,normal,none,Account | Chat | Company | Home | Plans | Reports,300 305 307 317 319 321 322 338 339 341 393 394 395 396 398 403 408 409 410 411 417 419 420 421 422 424 425 426 427 428 429 430 431 439
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",14px,600,20px,normal,none,Plans,307 311 421
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",14px,500,19.6px,normal,none,Company | Home | Reports,317 319 321 322 330 331 338 339 341 346 408 409 410 411 425 426 427 428 429 430 431
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",14.5px,400,21px,normal,none,Company | Home,317 319 322 330 331 338 339 341 346 409 410 411
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",14.5px,400,20.3px,normal,none,Account | Chat,393 394 395 396 398 403 417
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",15px,400,21px,normal,none,Account | Chat | Company | Database | Explore | Home | Plans | Reports | Saved | Settings | Team,300 305 307 309 310 311 317 319 321 322 330 331 338 339 341 346 348 349 351 352 353 354 355 366 367 368 369 370 372 381 382 383 384 387 388 389 390 391 393 394 395 396 398 403 405 406 407 408 409 410 411 412 413 414 415 416 417 418 419 420 421 422 423 424 425 426 427 428 429 430 431 436 437 438 439
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",15px,600,21px,normal,none,Account | Chat | Company | Database | Explore | Home | Plans | Reports | Saved | Settings | Team,300 305 307 317 319 321 322 338 339 341 346 348 349 351 352 353 354 355 366 367 368 369 370 372 381 382 383 384 387 388 389 393 394 395 396 398 403 405 406 407 408 409 410 411 412 413 414 415 416 417 418 419 420 421 422 423 424 425 426 427 428 429 436 437 439
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",15px,500,21px,normal,none,Plans | Reports | Team,300 305 307 309 310 311 419 420 421 422 424 425 426 427 428 429 430 431 436 437 438 439
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",15px,600,42px,normal,none,Team,436 437 438
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",15.5px,600,21.7px,normal,none,Account | Chat,393 394 395 396 398 403 417
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",16px,600,22.4px,normal,none,Plans | Reports,300 305 307 309 310 311 419 420 421 422 424 439
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",16px,400,22.4px,normal,none,Account | Chat,393 394 395 396 398 403 417
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",17px,400,23.8px,normal,none,Account | Chat | Company | Database | Explore | Home | Plans | Reports | Saved | Settings | Team,300 305 307 309 310 311 317 319 321 322 330 331 338 339 341 346 348 349 351 352 353 354 355 366 367 368 369 370 372 381 382 383 384 387 388 389 390 391 393 394 395 396 398 403 405 406 407 408 409 410 411 412 413 414 415 416 417 418 419 420 421 422 423 424 425 426 427 428 429 430 431 436 437 438 439
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",17px,600,23.8px,normal,none,Account | Chat | Company | Database | Explore | Home | Plans | Reports | Saved,300 305 307 309 310 311 317 319 321 322 330 331 338 339 341 346 348 349 351 352 353 354 355 366 367 368 369 370 372 381 382 383 384 387 388 389 390 391 393 394 395 396 398 403 408 409 410 411 412 413 414 415 416 417 418 419 420 421 422 424 425 426 427 428 429 430 431 439
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",17px,599,23.8px,normal,none,Home,408
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",17px,571.25,23.8px,normal,none,Database,414
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",17px,599.75,23.8px,normal,none,Reports,419
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",20px,700,28px,normal,none,Reports,425 426 427 428 429 430 431
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",22px,700,30.8px,-0.22px,none,Team,436 437 438
+"Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif",26px,650,27.3px,-0.78px,none,Plans,307 309 310 311 421
+"Inter, -apple-system, BlinkMacSystemFont, ""Segoe UI"", sans-serif",14px,400,21px,normal,none,Account | Chat | Company | Database | Explore | Home | Plans | Reports | Saved | Settings | Team,300 305 307 309 310 311 317 319 321 322 330 331 338 339 341 346 348 349 351 352 353 354 355 366 367 368 369 370 372 381 382 383 384 387 388 389 390 391 393 394 395 396 398 403 405 406 407 408 409 410 411 412 413 414 415 416 417 418 419 420 421 422 423 424 425 426 427 428 429 430 431 436 437 438 439
+"Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif",11px,400,14px,normal,none,Reports,425 426 427 428 429 430 431
+"Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif",12px,400,26px,normal,none,Company | Explore | Home,317 319 322 330 331 338 339 341 346 372 409 410 411 412 413
+"Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif",12px,400,16px,normal,none,Reports,425 426 427 428 429 430 431
+"Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif",12px,400,16.8px,normal,none,Reports,425 426 427 428 429 430 431
+"Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif",12px,500,16px,normal,none,Reports,427 429 431
+"Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif",12.5px,500,12.5px,normal,none,Company | Database | Home | Reports,317 319 322 330 331 338 339 341 346 349 351 352 353 354 355 366 367 368 369 370 409 410 411 415 416 425 426 427 428 429 430 431
+"Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif",12.5px,500,17.5px,normal,none,Database,349 351 352 353 354 355 366 367 368 369 370 415 416
+"Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif",12.5px,400,17.5px,normal,none,Settings,405 406 407 423
+"Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif",13px,400,18.2px,normal,none,Company | Home | Reports,317 319 322 330 331 338 339 341 346 409 410 411 425 426 427 428 429 430 431
+"Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif",13px,600,18.2px,normal,none,Team,436 437 438
+"Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif",13.5px,500,18.9px,normal,none,Company | Explore | Reports,341 346 372 381 382 412 413 425 426 427 428 429 430 431
+"Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif",14px,600,19.6px,normal,none,Plans | Reports,300 305 307 309 310 311 420 421 422 425 426 427 428 429 430 431
+"Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif",14px,600,14px,normal,none,Plans | Reports,300 305 307 309 310 311 420 421 422 425 426 427 428 429 430 431
+"Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif",14px,500,18px,-0.14px,none,Reports,425 426 427 428 429 430 431
+"Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif",15px,400,21px,normal,none,Account | Chat | Company | Database | Explore | Plans | Reports | Settings,300 305 307 309 310 311 341 346 348 349 351 352 353 354 355 366 367 368 369 370 372 381 382 393 394 395 396 398 403 405 406 407 412 413 414 415 416 417 419 420 421 422 423 424 425 426 427 428 429 430 431 439
+"Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif",15px,500,21px,normal,none,Account | Chat | Database | Plans | Reports | Settings,300 305 307 309 310 311 348 349 351 352 353 354 355 366 367 368 369 370 393 394 395 396 398 403 405 406 407 414 415 416 417 419 420 421 422 423 424 425 426 427 428 429 430 431 439
+"Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif",15px,400,15px,-0.15px,none,Settings,405 406 407 423
+"Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif",15px,400,21px,-0.15px,none,Settings | Team,405 406 407 423 436 437 438
+"Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif",15px,600,15px,-0.15px,none,Team,436 437 438
+"Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif",30px,500,32px,-0.9px,none,Reports,425 426 427 428 429 430 431
+"Inter, Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif, sans-serif",10.5px,600,14.7px,normal,none,Database,349 351 352 353 354 355 366 367 415 416
+"Inter, Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif, sans-serif",10.5px,500,14.7px,0.525px,uppercase,Explore,382
+"Inter, Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif, sans-serif",11px,400,15.4px,normal,none,Explore | Saved,382 387 388 389 390
+"Inter, Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif, sans-serif",11px,500,15.4px,normal,none,Explore,382
+"Inter, Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif, sans-serif",11.2px,600,16px,normal,none,Database,354 355
+"Inter, Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif, sans-serif",11.5px,600,16.1px,0.69px,uppercase,Database,348 349 351 352 353 354 355 366 367 368 369 370 414 415 416
+"Inter, Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif, sans-serif",12px,400,16.8px,normal,none,Database,349 351 352 353 354 355 366 367 368 369 370 415 416
+"Inter, Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif, sans-serif",12px,500,16.8px,normal,none,Database,354 355
+"Inter, Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif, sans-serif",12.5px,400,17.5px,normal,none,Database | Explore | Settings,348 349 351 352 353 354 355 366 367 368 369 370 372 382 405 406 407 412 413 414 415 416 423
+"Inter, Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif, sans-serif",12.5px,600,17.5px,normal,none,Database | Explore,369 370 382
+"Inter, Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif, sans-serif",12.5px,500,17.5px,normal,none,Explore,372 412 413
+"Inter, Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif, sans-serif",13px,400,18.2px,normal,none,Database | Explore,348 349 351 352 353 354 355 366 367 368 369 370 372 412 413 414 415 416
+"Inter, Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif, sans-serif",13px,400,18px,normal,none,Database | Explore,348 349 351 352 353 354 355 366 367 372 412 413 414 415 416
+"Inter, Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif, sans-serif",13px,400,20px,normal,none,Database,354 355
+"Inter, Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif, sans-serif",13px,500,20px,normal,none,Database | Saved,354 355 387 388 389 390
+"Inter, Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif, sans-serif",13px,600,18.2px,normal,none,Database | Explore | Settings,354 355 382 405 406 407 423
+"Inter, Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif, sans-serif",13px,500,18.2px,normal,none,Explore,372 412 413
+"Inter, Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif, sans-serif",13px,400,17.55px,normal,none,Settings,405 406 407 423
+"Inter, Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif, sans-serif",13.5px,400,18.9px,normal,none,Database | Settings,348 349 351 352 353 354 355 366 367 368 369 370 405 406 407 414 415 416 423
+"Inter, Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif, sans-serif",13.6px,400,20px,normal,none,Database,354 355
+"Inter, Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif, sans-serif",14px,400,19.6px,normal,none,Database | Explore,348 349 351 352 353 354 355 366 367 368 369 370 372 412 413 414 415 416
+"Inter, Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif, sans-serif",14px,500,19.6px,normal,none,Database,348 349 351 352 353 354 355 366 367 368 369 370 414 415 416
+"Inter, Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif, sans-serif",14px,600,19.6px,normal,none,Database | Settings,348 349 351 352 353 354 355 366 367 368 369 370 405 406 407 414 415 416 423
+"Inter, Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif, sans-serif",14px,400,19.6px,0.14px,none,Explore,372 382 412 413
+"Inter, Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif, sans-serif",14px,400,16px,0.14px,none,Saved,387 388 389 390
+"Inter, Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif, sans-serif",14px,600,16px,0.14px,none,Saved,387 388 389 390
+"Inter, Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif, sans-serif",14.5px,500,20.3px,normal,none,Database | Settings,348 349 351 352 353 354 355 366 367 368 369 370 405 406 407 414 415 416 423
+"Inter, Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif, sans-serif",14.5px,500,20.3px,-0.145px,none,Database,349 351 352 353 354 355 366 367 415 416
+"Inter, Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif, sans-serif",14.5px,500,19px,-0.145px,none,Database,349 351 352 353 354 355 366 367 415 416
+"Inter, Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif, sans-serif",15px,400,21px,normal,none,Database | Explore | Saved | Settings,348 349 351 352 353 354 355 366 367 368 369 370 372 382 387 388 389 390 405 406 407 412 413 414 415 416 423
+"Inter, Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif, sans-serif",15px,600,21px,normal,none,Database | Explore,348 349 351 352 353 354 355 366 367 368 369 370 382 414 415 416
+"Inter, Inter, Inter, -apple-system, BlinkMacSystemFont, ""Helvetica Neue"", Arial, sans-serif, sans-serif, sans-serif",16px,600,22.4px,normal,none,Settings,405 406 407 423
+"Inter, sans-serif",13px,500,16.9px,-0.18px,none,Explore,372 412 413
